@@ -13,7 +13,7 @@
 
    <img width="589" height="441" alt="image" src="https://github.com/user-attachments/assets/58198762-b8e4-4830-8715-9413af01f65c" />
 
-5. Ben will provide the verification in the Wechat group, enter the code provided. (Download the Woolworth app, you will only need to do verification once, on browser, it is every 30 days I think) 
+5. Ben will provide the verification in the Wechat group, enter the code provided. (Download the Woolworth app, you will only need to do verification once, on comptuer browser, it is every 30 days I think) 
 
    <img width="489" height="463" alt="image" src="https://github.com/user-attachments/assets/757a9d47-ab6d-4c8b-882c-99207e6db99e" />
 
