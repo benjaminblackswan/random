@@ -22,6 +22,6 @@
    <img width="870" height="871" alt="image" src="https://github.com/user-attachments/assets/02559c8a-3f2a-4ef5-bcc7-82d83f981f4b" />
 
 
-7. Ben will check out the cart once it hit $75, for urgent purchases, beg your mom :)
+7. Ben will check out the cart once it hit $75.
 
 
